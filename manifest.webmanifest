@@ -1,0 +1,1 @@
+{"name":"My Daily Life Planner","short_name":"Life Planner","description":"Organize My Life 2027","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#fff8f3","theme_color":"#f7c6d4","lang":"id","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
